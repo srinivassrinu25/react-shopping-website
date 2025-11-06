@@ -1,0 +1,17 @@
+.breadcrum{
+    display: flex;
+    align-items: center;
+    gap:8px;
+    color: #5e5e5e;
+    font-size: 20px;
+    font-weight: 60px 170px;
+    margin: 60px 170px;
+    text-transform: capitalize;
+}
+
+
+
+.breadcrum img{
+    height: 20px;
+
+}

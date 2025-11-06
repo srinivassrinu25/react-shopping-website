@@ -1,8 +1,6 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
+
+ .App-logo {
   height: 40vmin;
   pointer-events: none;
 }
@@ -21,8 +19,8 @@
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
-}
+  color: white;}
+
 
 .App-link {
   color: #61dafb;
@@ -35,4 +33,4 @@
   to {
     transform: rotate(360deg);
   }
-}
+} 

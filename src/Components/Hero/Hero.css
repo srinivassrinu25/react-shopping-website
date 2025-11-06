@@ -1,0 +1,93 @@
+ html,body{
+    margin: 0;
+    
+  
+    
+} 
+
+
+
+
+.hero{
+    height: 100vh;
+    background: linear-gradient(180deg,#fde1ff,#e1ffea22 60%); 
+    display: flex;
+}
+
+.hero-left{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 180px;
+    line-height: 1.1;
+}
+
+.hero-left h2{
+    color: #090909;
+    font-size: 35px;
+    font-weight: 600;
+  
+}
+
+.hero-left p{
+    color: #090909;
+    font-size: 75px;
+    font-weight: 410;
+    margin-bottom: -1;
+
+}
+
+.hand-hand-icon{
+    display: flex;
+    align-items: center;
+    gap:9px;
+    margin-bottom: -36px;
+    
+
+}
+
+.hand-hand-icon img{
+    width: 105px;
+}
+
+.hero-latest-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+    width: 310px;
+    height: 70px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: #ff4141;
+    color: white;
+    font-size: 22px;font-weight: 500;
+
+}
+
+.hero-latest-btn img {
+    height: 55px;
+    width: 35px;
+
+}
+
+.hero-right{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-right img{
+    height: 780px;
+    width: 1350px;
+    /* margin-top: -90px; */
+   margin-right: -70px;
+}
+
+
+
+ 
+
